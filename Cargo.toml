@@ -1,0 +1,9 @@
+[package]
+name = "bbpe"
+version = "0.1.0"
+edition = "2021"
+description = "A from-scratch Rust prototype for byte-level byte pair encoding"
+readme = "README.md"
+
+[dependencies]
+rustc-hash = "2"

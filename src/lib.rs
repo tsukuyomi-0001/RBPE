@@ -1,4 +1,9 @@
-use std::string::{self, FromUtf8Error};
+//! A from-scratch Rust prototype for byte-level byte pair encoding.
+//!
+//! RBPE learns adjacent byte-pair merges from training text, applies the
+//! merges to encode text, and reverses the merge history to decode token IDs.
+
+use std::string::FromUtf8Error;
 
 use rustc_hash::FxHashMap;
 

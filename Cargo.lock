@@ -3,7 +3,7 @@
 version = 4
 
 [[package]]
-name = "BBPE"
+name = "bbpe"
 version = "0.1.0"
 dependencies = [
  "rustc-hash",
